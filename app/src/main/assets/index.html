@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone HUD</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: system-ui, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .hud {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 12px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid #334155;
+    }
+    .card {
+      background: #1e293b;
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .label {
+      font-size: 11px;
+      color: #94a3b8;
+      text-transform: uppercase;
+    }
+    .value {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="hud">
+    <div class="card">
+      <div class="label">Battery</div>
+      <div class="value" id="battery">--%</div>
+    </div>
+    <div class="card">
+      <div class="label">Network</div>
+      <div class="value" id="network">--</div>
+    </div>
+    <div class="card">
+      <div class="label">Bluetooth</div>
+      <div class="value" id="bluetooth">N/A</div>
+    </div>
+    <div class="card">
+      <div class="label">Speed</div>
+      <div class="value" id="speed">--</div>
+    </div>
+  </div>
+  <script src="hud.js"></script>
+</body>
+</html>
